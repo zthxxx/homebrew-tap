@@ -1,30 +1,30 @@
 class Zshireki < Formula
   desc "Lightweight inline Zsh history search widget replacing Ctrl+R"
   homepage "https://zshireki.zthxxx.me"
-  version "2.1.5"
+  version "2.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/zthxxx/zshireki/releases/download/v2.1.5/zshireki_2.1.5_darwin_arm64.tar.gz"
-      sha256 "9cdf069852936eb435b5a61bce0102f9a05af5ebb3d71f66cd31e66801f418d0"
+      url "https://github.com/zthxxx/zshireki/releases/download/v2.2.0/zshireki_2.2.0_darwin_arm64.tar.gz"
+      sha256 "60a967ff4877e75aab3b02113e2d2a3cbbe2d118dba6bb9ff8eb725e0194c8bb"
     end
 
     on_intel do
-      url "https://github.com/zthxxx/zshireki/releases/download/v2.1.5/zshireki_2.1.5_darwin_amd64.tar.gz"
-      sha256 "de211cc0b68d88990ae2a5e05990bd603993ad167ba1ba7577e0cf240f8fe14a"
+      url "https://github.com/zthxxx/zshireki/releases/download/v2.2.0/zshireki_2.2.0_darwin_amd64.tar.gz"
+      sha256 "bf512a912a20d63f3ddceebb7bede527cf166272aaa06839ddef963b4e21e4fb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zthxxx/zshireki/releases/download/v2.1.5/zshireki_2.1.5_linux_arm64.tar.gz"
-      sha256 "2ca3046ce36fd7af16a1838c3a362e747cdcbce1d23831bff25d202e1f3ed538"
+      url "https://github.com/zthxxx/zshireki/releases/download/v2.2.0/zshireki_2.2.0_linux_arm64.tar.gz"
+      sha256 "17cf5d0d315e04904fffd0b2f561a1a9f9c9d569567fb74ac6f64e2e4711dc24"
     end
 
     on_intel do
-      url "https://github.com/zthxxx/zshireki/releases/download/v2.1.5/zshireki_2.1.5_linux_amd64.tar.gz"
-      sha256 "a52c2493fa82fafe439be7e30756e293a55e6684811a08cb4f685c4c1c1ab636"
+      url "https://github.com/zthxxx/zshireki/releases/download/v2.2.0/zshireki_2.2.0_linux_amd64.tar.gz"
+      sha256 "e44427e1ca7320f9aef7fefd6efcfdcda77c3ee271d6e21d3393587a88f67219"
     end
   end
 
